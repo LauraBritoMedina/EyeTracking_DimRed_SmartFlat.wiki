@@ -11,7 +11,7 @@ Patient	C1_dur	C1_fix_max_dur	C1_fix_min_dur	C1_fix_mean_dur	C1_fix_med_dur	C1_f
 2. Change the value of the "clf" variable to "lda" or "svm" to choose the classifier (read the documentation of the script)
 
 Output:
-The script generates an excel 3 excel files (1 for each dimensionality reduction method). Each file contains 3 tabs:
+The script generates 3 excel files (1 for each dimensionality reduction method). Each file contains 3 tabs:
 - The first one contains the training time of the selected classifier.
 - The second contains the training accuracy of the selected classifier
 - The third contains the testing accuracy of the selected classifier
