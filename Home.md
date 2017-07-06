@@ -27,23 +27,4 @@ The script generates 3 excel files (1 for each dimensionality reduction method).
 - The second contains the training accuracy of the selected classifier
 - The third contains the testing accuracy of the selected classifier
 
-METHODOLOGY
-
-In this program we use 3 dimensionality reduction methods:
-
-1. Random Forest
-2. PCA
-3. ICA
-
-And 2 options of classifiers:
-
-1. LDA
-2. SVM
-
-It was done this way with the aim of studying the characteristics of the features and their effect in classifiers of different complexity. 
-
-Ps: To modufy the hyperparamenters of the classifiers check Main_ICA, Main_PCA and Main_RF.
-
-
-
 
